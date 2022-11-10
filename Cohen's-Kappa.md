@@ -1,3 +1,4 @@
+[Original source](https://www.statology.org/cohens-kappa-statistic/)
 # Cohen's Kappa
 ![image](https://user-images.githubusercontent.com/15357871/201087265-3c3e9023-9c71-41b0-87fc-dd74eb324d2d.png)
 
